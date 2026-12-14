@@ -1,15 +1,17 @@
-# Partes Interessadas
+# Partes interessadas
 
-A matriz oficial está na [planilha Google — Partes Interessadas](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing).
+A planilha do grupo é a referência para esta atividade: [abrir Partes Interessadas no Google Sheets](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing).
 
-A planilha fornecida pelo grupo registra oito stakeholders, suas necessidades, motivações, Poder organizacional, Influência no projeto, PLU, Interesse e Engajamento.
+Ela lista oito partes interessadas e traz as classificações de Poder, Influência, PLU, Interesse e Engajamento.
 
-A cópia pública resumida preserva os papéis e classificações no documento consolidado. Nomes e endereços de e-mail foram omitidos para não republicar informações pessoais no repositório público.
+As partes interessadas são: Proprietário(a), Gerente, Vendedor(a)/Atendente, Estoquista/Repositor(a), Financeiro, Cliente da loja, Responsável pela TI e Fornecedor.
 
-A aba de histórias do usuário também inclui o papel “Responsável pelo inventário”, que não aparece como stakeholder autônomo na matriz. O grupo deve confirmar se essa função corresponde ao Estoquista/Repositor(a).
+Na cópia pública do material, nomes e e-mails pessoais foram retirados. As funções e classificações foram mantidas.
 
-## Desejos das partes interessadas
+## Desejos e prioridades
 
-A matriz oficial de cinco desejos e priorização MoSCoW está na [planilha Google — Desejos das partes interessadas](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing).
+Os cinco desejos e a classificação MoSCoW estão na [planilha de desejos](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing).
 
-A síntese consolidada está em [Desejos e MoSCoW no documento final](../entrega-final/README.md).
+## Observação sobre os papéis
+
+Na planilha de histórias aparece também o papel “Responsável pelo inventário”, que não está separado na matriz de partes interessadas. O grupo precisa confirmar se esse papel é o Estoquista/Repositor(a).
