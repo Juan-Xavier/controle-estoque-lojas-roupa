@@ -1,12 +1,12 @@
-# Diagrama de Casos de Uso — Sistema de Controle de Estoque para Lojas de Roupas
+# Casos de uso — Sistema de Controle de Estoque para Lojas de Roupas
 
 ## 1. Objetivo e escopo
 
-O sistema, disponibilizado em versão web e aplicativo mobile, apoia o controle diário de roupas por modelo, cor, tamanho, quantidade e localização física. O diagrama cobre a abertura do estoque, a consulta durante o atendimento, o registro das movimentações, os alertas de estoque crítico e o fechamento diário com análise de acurácia.
+O sistema serve para controlar o estoque da loja por modelo, cor, tamanho, quantidade e local. O diagrama mostra quem usa cada função, desde a abertura do estoque até o fechamento do dia.
 
-Os dois canais (web e mobile) são formas de acesso ao mesmo sistema; por isso, não foram desenhados como atores separados.
+Web e celular são apenas formas de acessar o mesmo sistema, por isso não aparecem como atores separados. Na primeira versão, o acesso pelo celular será por PWA.
 
-## 2. Atores e objetivos
+## 2. Quem usa o sistema
 
 | Ator | Objetivo no sistema |
 |---|---|
@@ -16,21 +16,19 @@ Os dois canais (web e mobile) são formas de acesso ao mesmo sistema; por isso, 
 | Estoquista / Repositor(a) | Registrar estoque inicial, entradas, reposições, transferências, locais e contagens físicas. |
 | Financeiro | Consultar relatórios e histórico para apoiar conferências de movimentações e divergências. |
 
-### Stakeholders que não aparecem como atores diretos
+### Partes interessadas que não usam o sistema diretamente
 
-A cliente da loja é beneficiária indireta: recebe atendimento mais rápido, mas a descrição atual não prevê que ela utilize o software. O fornecedor também é beneficiário indireto, pois não há portal ou integração direta prevista para ele. O responsável pela TI é stakeholder de apoio à consistência entre web e mobile, mas a proposta não define funcionalidades administrativas específicas para sua interação direta. Esses papéis podem tornar-se atores em versões futuras, caso sejam adicionadas funcionalidades próprias.
+A cliente sente o benefício no atendimento, mas não entra no sistema. O fornecedor não tem portal nem integração prevista. A TI ajuda com a parte técnica, mas não tem uma função própria definida nesta versão.
 
-## 3. Diagrama completo
+## 3. Diagrama
 
-Para evitar sobreposição e facilitar a leitura, o diagrama foi dividido em cinco visões funcionais. Juntas, elas representam os 15 casos de uso do sistema.
+O diagrama geral está disponível em [SVG](Diagrama_Casos_de_Uso_Controle_Estoque.svg). Para ler cada parte com mais facilidade, também há [cinco diagramas separados](casos-de-uso/README.md). O arquivo editável está em [PlantUML](Diagrama_Casos_de_Uso_Controle_Estoque.puml).
 
-Consulte a [visão geral dos módulos](Diagrama_Casos_de_Uso_Controle_Estoque.svg) e os [cinco diagramas separados](casos-de-uso/README.md). O arquivo-fonte editável é [Diagrama_Casos_de_Uso_Controle_Estoque.puml](Diagrama_Casos_de_Uso_Controle_Estoque.puml).
+## 4. Fluxos e alternativas
 
-## 4. Cenários principais e alternativos
+Os fluxos principais e o que acontece em cada alternativa estão em [Cenários Principais e Alternativos](Cenarios_Principais_e_Alternativos.md).
 
-Os passos principais e as condições alternativas dos 15 casos estão descritos em [Cenários Principais e Alternativos](Cenarios_Principais_e_Alternativos.md). Cada alternativa identifica sua condição de ativação e a resposta esperada do sistema.
-
-## 5. Catálogo de casos de uso
+## 5. Lista dos casos de uso
 
 | ID | Caso de uso | Ator(es) principal(is) | Resultado esperado |
 |---|---|---|---|
@@ -50,9 +48,9 @@ Os passos principais e as condições alternativas dos 15 casos estão descritos
 | UC14 | Comparar saldo registrado com contagem física | Incluído por UC11 | O sistema identifica divergências entre registro e contagem. |
 | UC15 | Calcular Score de Acurácia | Incluído por UC11 | O sistema apresenta a acurácia do inventário conforme fórmula a ser definida e validada. |
 
-## 6. Descrição completa de um caso de uso (um aluno)
+## 6. UC06 detalhado — Registrar venda ou saída
 
-A descrição abaixo é um caso de uso principal, escolhido por ser central para a confiabilidade do estoque. Cada integrante do grupo deve ficar responsável por apenas um caso de uso completo; os demais casos do catálogo podem ser distribuídos entre os outros integrantes, sem duplicar a descrição.
+Escolhemos o UC06 como exemplo de descrição completa. Cada aluno deve detalhar apenas um caso, de preferência diferente dos colegas.
 
 ### UC06 — Registrar venda ou saída de peça
 
@@ -117,18 +115,18 @@ A descrição abaixo é um caso de uso principal, escolhido por ser central para
 - **Frequência:** alta, pois ocorre ao longo do expediente sempre que uma peça é vendida ou retirada.
 - **Importância:** essencial (*Must Have* na priorização inicial), pois sem atualizar as saídas a consulta de disponibilidade perde confiabilidade.
 
-## 7. Outros casos de uso grandes que podem ser distribuídos entre os demais alunos
+## 7. Sugestões para dividir entre os alunos
 
-Para cumprir a regra de um caso completo por aluno, os seguintes casos são boas opções para os outros integrantes:
+Os outros integrantes podem escolher um dos casos abaixo, sem repetir o UC06:
 
 - **UC03 — Registrar estoque inicial (abertura do expediente).**
 - **UC04 — Consultar disponibilidade e localização de uma peça.** (Pode detalhar UC04 e UC05 juntos somente se o professor aceitar como um único objetivo de consulta.)
 - **UC08 — Transferir peça entre locais da loja.**
 - **UC11 — Realizar fechamento diário do estoque e calcular Score de Acurácia.**
 
-Cada integrante deve escolher um caso diferente e desenvolver a sua própria especificação completa.
+Cada integrante escolhe um caso e faz a descrição completa dele.
 
-## 8. Premissas e pontos a validar
+## 8. Coisas que ainda precisam ser decididas
 
 - Quais perfis podem registrar vendas, saídas, ajustes, transferências e contagens.
 - Se as vendas serão registradas manualmente ou integradas a um PDV.
@@ -137,4 +135,4 @@ Cada integrante deve escolher um caso diferente e desenvolver a sua própria esp
 - Se a atualização será exclusivamente online e como tratar indisponibilidade de conexão.
 - Se haverá cadastro de novos produtos e locais exclusivamente por gerente ou também pelo proprietário.
 
-> **Importante:** a descrição do projeto informa as funcionalidades gerais, mas não define permissões detalhadas, integração com caixa, limite configurável de alerta ou fórmula do Score. Esses pontos estão identificados como premissas a validar, não como requisitos já confirmados.
+> A descrição inicial não define permissões, integração com o caixa, limite de alerta ou fórmula do Score. Por isso, esses pontos aparecem como decisões pendentes.
