@@ -1,18 +1,15 @@
 # Partes Interessadas
 
-A matriz fornecida pelo grupo identifica oito partes interessadas. A versão pública da planilha preserva necessidades, motivações, Poder, Influência, PLU, Interesse e Engajamento, mas omite nomes e e-mails pessoais.
+A matriz oficial está na [planilha Google — Partes Interessadas](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing).
 
-| Parte interessada | Necessidade/objetivo principal | Engajamento |
-|---|---|---|
-| Proprietário(a) | Visão consolidada do estoque, vendas, reposição e acurácia; reduzir perdas e divergências. | LIDERA |
-| Gerente | Acompanhar disponibilidade, movimentações, reposições e fechamento diário. | APÓIA |
-| Vendedor(a) / Atendente | Consultar tamanhos, quantidades e localização rapidamente. | APÓIA |
-| Estoquista / Repositor(a) | Saber onde cada peça está e registrar entradas, saídas e movimentações. | APÓIA |
-| Financeiro | Conferir saldos e acompanhar o Score de Acurácia. | APÓIA |
-| Cliente da loja | Encontrar rapidamente produto e tamanho desejado; é beneficiária indireta. | NEUTRO |
-| Responsável pela TI | Manter requisitos claros, dados consistentes e integração web/mobile. | LIDERA |
-| Fornecedor | Receber informação sobre necessidade de reposição e demanda; benefício indireto. | APÓIA |
+A planilha fornecida pelo grupo registra oito stakeholders, suas necessidades, motivações, Poder organizacional, Influência no projeto, PLU, Interesse e Engajamento.
 
-**Atores diretos dos casos de uso:** Proprietário(a), Gerente, Vendedor(a)/Atendente, Estoquista/Repositor(a) e Financeiro. Cliente, fornecedor e TI permanecem como stakeholders sem caso de uso direto definido no escopo atual.
+A cópia pública resumida preserva os papéis e classificações no documento consolidado. Nomes e endereços de e-mail foram omitidos para não republicar informações pessoais no repositório público.
 
-**Observação de consistência:** a planilha de histórias contém o papel “Responsável pelo inventário”, que não aparece na matriz. O grupo deve confirmar se esse papel corresponde ao Estoquista/Repositor(a) ou se é um stakeholder adicional.
+A aba de histórias do usuário também inclui o papel “Responsável pelo inventário”, que não aparece como stakeholder autônomo na matriz. O grupo deve confirmar se essa função corresponde ao Estoquista/Repositor(a).
+
+## Desejos das partes interessadas
+
+A matriz oficial de cinco desejos e priorização MoSCoW está na [planilha Google — Desejos das partes interessadas](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing).
+
+A síntese consolidada está em [Desejos e MoSCoW no documento final](../entrega-final/README.md).
