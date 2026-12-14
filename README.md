@@ -10,7 +10,7 @@ Software web responsivo, instalável no celular como PWA, para controlar diariam
 
 ## Entrega final consolidada
 
-- [Proposta final em PDF](docs/entrega-final/Proposta_Final_Controle_Estoque_Roupas.pdf)
+- **Proposta final em PDF:** arquivo fornecido junto à submissão; o índice e todos os materiais-fonte estão na pasta [docs/entrega-final](docs/entrega-final/README.md).
 - [Descrição informal](docs/proposta/Descricao_Informal.md)
 - [Partes interessadas](docs/partes-interessadas/README.md)
 - [Planilha Google — Desejos das partes interessadas](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing)
