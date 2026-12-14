@@ -1,17 +1,17 @@
-# Descrição informal — Sistema de Controle de Estoque para Lojas de Roupas
+# Descrição informal do projeto
 
-A ideia é um software, disponibilizado na web e no celular, voltado à orquestração e ao controle diário da disponibilidade de roupas em lojas. O objetivo é dar visibilidade às quantidades e aos tamanhos disponíveis em tempo real.
+A ideia é fazer um sistema para lojas de roupas conseguirem controlar melhor as peças que têm em estoque. Ele deve funcionar na web e também no celular, mostrando a quantidade de cada modelo, cor e tamanho, além do lugar onde a peça está.
 
-No início do expediente, a lojista, gerente ou vendedora registra as peças disponíveis na loja, categorizando-as por modelo, cor, tamanho (PP, P, M, G, GG etc.), quantidade e localização inicial. A leitura/captura pode ser utilizada quando disponível; o lançamento manual rápido também é previsto.
+No começo do expediente, alguém da loja registra as peças disponíveis. Pode informar modelo, cor, tamanho (PP, P, M, G, GG etc.), quantidade e local. Quando houver leitura automática, ela pode ser usada; o cadastro manual também precisa ser rápido.
 
-Durante o atendimento, a equipe consulta rapidamente quantas peças restam de determinado modelo e quais tamanhos estão disponíveis, sem deixar a cliente esperando enquanto procura fisicamente o produto.
+Durante o atendimento, a vendedora consulta o sistema para saber se ainda tem aquele modelo e tamanho. Assim, não precisa sair procurando pela loja toda sem saber se a peça está disponível.
 
-O sistema também registra a localização física das peças, em locais como araras, vitrines, bolsas, prateleiras e depósito. A localização é atualizada quando uma peça é movimentada, permitindo que a vendedora encontre o produto com rapidez.
+Também será possível marcar onde cada peça fica: arara, vitrine, bolsa, prateleira ou depósito. Quando uma peça mudar de lugar, a equipe atualiza essa informação.
 
-Quando uma peça é vendida, retirada ou transferida entre locais, a movimentação é registrada e o saldo é atualizado após validação e confirmação. O sistema sinaliza situações críticas, como a última unidade M de uma blusa, para apoiar a reposição a partir do depósito.
+Quando uma peça for vendida ou retirada, o saldo deve diminuir. Quando entrar peça nova ou houver reposição, o saldo aumenta. O sistema também avisa quando está acabando, por exemplo, quando resta só uma unidade M de uma blusa.
 
-Ao final do expediente, o sistema apoia o fechamento diário, comparando o estoque registrado com a contagem física e as movimentações do dia. A solução apresenta divergências e um Score de Acurácia para acompanhar a confiabilidade do inventário. A fórmula do Score ainda precisa ser definida e validada com os responsáveis pela operação.
+No fim do dia, a equipe confere o estoque e compara a contagem física com o que ficou registrado no sistema. O fechamento mostra as diferenças. A ideia também é ter um Score de Acurácia, mas a fórmula ainda precisa ser combinada com a loja.
 
-## Delimitação adotada na Gestão de Projeto
+## O que entrou na primeira versão planejada
 
-A descrição informal menciona web e aplicativo mobile. Para a baseline do MVP, o escopo foi delimitado como aplicação web responsiva, instalável no celular como PWA (Progressive Web App), usando a mesma base de dados. Aplicativo nativo, modo offline e publicação em App Store/Google Play não fazem parte da estimativa atual.
+A descrição inicial fala em web e aplicativo mobile. Para a primeira versão, a Gestão de Projeto considera uma página web responsiva que pode ser instalada no celular como PWA. Aplicativo nativo, uso offline e integração automática com caixa/ERP não entram nesta estimativa.
