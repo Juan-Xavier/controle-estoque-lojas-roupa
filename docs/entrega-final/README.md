@@ -18,7 +18,7 @@ Este diretório reúne a proposta consolidada de desenvolvimento do projeto acad
 | Casos de uso | [Descrição e catálogo](../Descricao_Casos_de_Uso_Controle_Estoque.md) · [Cenários principais e alternativos](../Cenarios_Principais_e_Alternativos.md) · [Diagrama geral](../Diagrama_Casos_de_Uso_Controle_Estoque.svg) |
 | Gestão de projeto | [Escopo, EAP, CPM, baseline, recursos e BAC](../gestao-projeto/README.md) · [Planilha editável](../gestao-projeto/Planejamento_Projeto_Controle_Estoque_Roupas.xlsx) |
 
-## Planilhas e matrizes fornecidas
+## Planilhas e matrizes 
 
 - [Planilha Google — Partes interessadas](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing).
 - [Planilha Google — Desejos das partes interessadas e MoSCoW](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing).
