@@ -1,6 +1,6 @@
 # Gestão de Projeto — Sistema de Controle de Estoque para Lojas de Roupas
 
-> Entrega da tarefa **Gestão de Projeto** (EEL873 — Engenharia de Software). A fonte editável de todo o conteúdo é a planilha [`Planejamento_Projeto_Controle_Estoque_Roupas.xlsx`](Planejamento_Projeto_Controle_Estoque_Roupas.xlsx).
+> Atividade de Gestão de Projeto — EEL873. Os números e o cronograma também estão na [planilha editável](Planejamento_Projeto_Controle_Estoque_Roupas.xlsx).
 
 ## Resumo
 
@@ -8,11 +8,11 @@
 |---|---|---|---|
 | **R$ 55.143,00** | 54 dias úteis | 08/03/2027 | 24/05/2027 |
 
-Desenvolver um MVP web responsivo, com uso no celular via PWA, para dar visibilidade ao estoque de roupas por modelo, cor, tamanho, quantidade e localização física. O sistema apoiará a abertura do estoque, consultas durante o atendimento, registro de vendas/saídas, entradas/reposições, transferências, alertas de última unidade/estoque baixo, contagem física e fechamento diário com análise de acurácia.
+A primeira versão será feita para uma loja piloto. A equipe poderá cadastrar o estoque, consultar modelos e tamanhos, ver onde as peças estão, registrar entradas e saídas e conferir o resultado no fechamento do dia. No celular, o acesso será por PWA.
 
 **Sumário:** [1. Escopo](#1-declaração-do-escopo) · [2. EAP](#2-estrutura-analítica-do-projeto-eap) · [3. Rede](#3-diagrama-de-rede-e-tabela-cpm) · [4. Baseline](#4-cronograma-baseline) · [5. Recursos](#5-recursos-por-atividade) · [6. Custos e BAC](#6-custos-e-bac)
 
-## 1. Declaração do escopo
+## 1. Escopo
 
 | Campo | Definição |
 |---|---|
@@ -30,7 +30,7 @@ Desenvolver um MVP web responsivo, com uso no celular via PWA, para dar visibili
 | **Critérios de sucesso** | Localização e resposta sobre disponibilidade mais rápidas; movimentações rastreáveis; nenhuma operação gera saldo negativo; fechamento evidencia divergências; usuários-chave aprovam o MVP. |
 | **Limites da estimativa** | Estimativa de MVP acadêmico/piloto. Não inclui expansão multiunidade nem integração legada. Os valores devem ser recalibrados com custos reais, impostos/encargos e cotações. |
 
-## 2. Estrutura Analítica do Projeto (EAP)
+## 2. EAP — Estrutura Analítica do Projeto
 
 ![EAP em árvore](EAP_arvore.png)
 
@@ -60,7 +60,7 @@ Desenvolver um MVP web responsivo, com uso no celular via PWA, para dar visibili
 | 1.5.3 | Implantação e segurança | Deploy, backup e verificações | Versão implantada e backup verificado | A14 |
 | 1.5.4 | Treinamento e documentação | Guia rápido e treinamento | Usuários-chave treinados e guia entregue | A15 |
 
-## 3. Diagrama de rede e tabela CPM
+## 3. Rede de atividades e cálculo CPM
 
 IMC/FMC = início/fim mais cedo (ES/EF); IMT/FMT = início/fim mais tarde (LS/LF). Contagem inclusiva: dia útil 1 = início da baseline. FT = IMT − IMC; FL = menor IMC das sucessoras − FMC − 1.
 
@@ -126,7 +126,7 @@ O Gantt semanal (S1–S12) está na aba **Baseline** da planilha.
 
 ## 5. Recursos por atividade
 
-Alocação estimada em horas por pacote de trabalho. Custo = horas × valor-hora PJ (prestadores contratados por projeto). As taxas ficam na tabela ao lado (coluna I) e alimentam a coluna E.
+As horas abaixo são estimativas para cada atividade. O custo foi calculado multiplicando as horas pelo valor por hora de cada profissional PJ. As taxas podem ser alteradas na planilha.
 
 | Atividade | Recurso | Horas | Taxa PJ (R$/h) | Custo |
 |---|---|---|---|---|
@@ -243,5 +243,5 @@ Alocação estimada em horas por pacote de trabalho. Custo = horas × valor-hora
 | Reserva de contingência (10%) |  | R$ 5.013,00 |
 | BAC — orçamento na conclusão |  | R$ 55.143,00 |
 
-> PREMISSAS FINANCEIRAS: as taxas são valores-hora de prestadores PJ (já incluem os tributos do prestador; não há encargos trabalhistas), na faixa júnior/pleno do mercado brasileiro em 2026. O tempo do usuário-chave da loja é contrapartida do cliente e não entra no BAC. Os custos não laborais são estimativas globais, não cotações. A reserva de contingência de 10% cobre riscos identificados (retrabalho, testes adicionais, ajustes de implantação) e integra o BAC; a reserva gerencial fica fora da linha de base de medição e, portanto, fora do BAC.
+> Os valores por hora são referências para profissionais PJ e servem só para estimar o trabalho. As horas do representante da loja são uma contrapartida do cliente, por isso não entram no BAC. Infraestrutura, domínio, ferramentas e aparelho de teste também são estimativas, não cotações. A reserva de contingência de 10% entra no BAC; a reserva gerencial fica fora dele.
 
