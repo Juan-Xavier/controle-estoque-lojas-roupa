@@ -4,7 +4,7 @@ Este diretório reúne a proposta consolidada de desenvolvimento do projeto acad
 
 ## Documento principal
 
-- **[Proposta final em PDF](Proposta_Final_Controle_Estoque_Roupas.pdf)** — documento consolidado com 24 páginas, contendo proposta informal, escopo, stakeholders, MoSCoW, valor B2B/B2C, histórias, casos de uso, cenários, EAP, rede CPM, baseline, recursos e BAC.
+**PDF consolidado:** o documento final em PDF (24 páginas) acompanha a entrega acadêmica; os materiais-fonte e as seções editáveis permanecem organizados neste repositório.
 
 ## Materiais por atividade
 
