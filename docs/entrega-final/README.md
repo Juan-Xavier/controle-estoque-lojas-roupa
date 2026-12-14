@@ -1,10 +1,10 @@
 # Entrega Final — Sistema de Controle de Estoque para Lojas de Roupas
 
-Este diretório reúne a proposta consolidada de desenvolvimento do projeto acadêmico.
+Esta pasta reúne os arquivos da entrega final e links para cada atividade feita durante o curso.
 
-## Documento principal
+## Documento final
 
-**PDF consolidado:** o documento final em PDF (24 páginas) acompanha a entrega acadêmica; os materiais-fonte e as seções editáveis permanecem organizados neste repositório.
+O PDF final acompanha a entrega acadêmica. Os arquivos editáveis e os materiais de cada atividade continuam organizados neste repositório.
 
 ## Materiais por atividade
 
@@ -30,10 +30,10 @@ Este diretório reúne a proposta consolidada de desenvolvimento do projeto acad
 - [Google Sheets — Partes interessadas](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing)
 - [Google Sheets — Desejos das partes interessadas](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing)
 
-## Notas de consolidação
+## Observações finais
 
-- O tema mantido é o sistema de controle de estoque de roupas, conforme a proposta do grupo.
-- A Gestão de Projeto atualmente publicada no repositório é a referência para as datas de baseline (08/03/2027 a 24/05/2027), duração (54 dias úteis) e BAC (R$ 55.143,00).
-- O Score de Acurácia depende de fórmula aprovada pelo proprietário/negócio; sem isso, o MVP pode apresentar divergências sem cálculo do indicador.
-- A cliente e o fornecedor são beneficiários indiretos; a matriz atual não prevê acesso direto deles ao sistema.
-- Os nomes e e-mails pessoais presentes na planilha original não são reproduzidos na cópia pública.
+- O projeto é o sistema de controle de estoque de roupas descrito pelo grupo.
+- Para prazo e orçamento, usamos a Gestão de Projeto que está no repositório: 54 dias úteis, de 08/03/2027 a 24/05/2027, e BAC de R$ 55.143,00.
+- A fórmula do Score ainda precisa ser aprovada. Sem ela, o sistema mostra as divergências, mas não calcula o indicador.
+- A cliente e o fornecedor são beneficiários indiretos e não terão acesso próprio ao sistema nesta versão.
+- Nomes e e-mails pessoais foram retirados da cópia pública das planilhas.
