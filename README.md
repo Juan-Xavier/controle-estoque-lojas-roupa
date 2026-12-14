@@ -2,8 +2,7 @@
 
 > Projeto acadêmico — Engenharia de Software (EEL873)
 
-**Entrega final:** [abrir a proposta consolidada em PDF](docs/entrega-final/Proposta_Final_Controle_Estoque_Roupas.pdf)  
-**Índice da documentação:** [docs/entrega-final](docs/entrega-final/README.md)
+**Documento principal da entrega:** o PDF consolidado acompanha a submissão acadêmica; os arquivos-fonte e o índice estão organizados em [docs/entrega-final](docs/entrega-final/README.md).
 
 ## Visão geral
 
