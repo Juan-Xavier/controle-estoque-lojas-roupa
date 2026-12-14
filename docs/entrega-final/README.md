@@ -12,7 +12,7 @@ Este diretório reúne a proposta consolidada de desenvolvimento do projeto acad
 |---|---|
 | Descrição informal | [Descrição informal](../proposta/Descricao_Informal.md) |
 | Partes interessadas | [Matriz e orientações](../partes-interessadas/README.md) |
-| Desejos e MoSCoW | [Matriz de desejos](../partes-interessadas/Desejos_das_Partes_Interessadas_MoSCoW.xlsx) |
+| Desejos e MoSCoW | [Planilha Google — Desejos das partes interessadas](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing) |
 | Proposta de valor B2B/B2C | [Análise B2B e B2C](../proposta/Valor_B2B_B2C.md) |
 | Histórias do usuário | [Histórias WHO/WHAT/WHY](../historias/Historias_do_Usuario.md) |
 | Casos de uso | [Descrição e catálogo](../Descricao_Casos_de_Uso_Controle_Estoque.md) · [Cenários principais e alternativos](../Cenarios_Principais_e_Alternativos.md) · [Diagrama geral](../Diagrama_Casos_de_Uso_Controle_Estoque.svg) |
@@ -20,8 +20,8 @@ Este diretório reúne a proposta consolidada de desenvolvimento do projeto acad
 
 ## Planilhas e matrizes fornecidas
 
-- [Partes interessadas e histórias do usuário — cópia pública](../partes-interessadas/Partes_Interessadas_e_Historias_Publica.xlsx). Dados de contato pessoais omitidos na cópia pública.
-- [Desejos das partes interessadas e MoSCoW](../partes-interessadas/Desejos_das_Partes_Interessadas_MoSCoW.xlsx).
+- [Planilha Google — Partes interessadas](https://docs.google.com/spreadsheets/d/1uwR7sgnxD4AJjiHZBJdi3OrRzvJAacZ_psgPp1WC06I/edit?usp=sharing).
+- [Planilha Google — Desejos das partes interessadas e MoSCoW](https://docs.google.com/spreadsheets/d/1xooBy6TcclJgv1o_MypG2tT86n3sfxtKDjuwhE_oM_4/edit?usp=sharing).
 
 ## Links oficiais
 
